@@ -70,10 +70,10 @@
     "remote": true,
   },
   "queues": {
-    "producers": [{ "binding": "QUEUE", "queue": "blog-queue" }],
+    "producers": [{ "binding": "QUEUE", "queue": "flare-stack-blog" }],
     "consumers": [
       {
-        "queue": "blog-queue",
+        "queue": "flare-stack-blog",
         "max_batch_size": 10,
         "max_batch_timeout": 5,
         "max_retries": 3,
